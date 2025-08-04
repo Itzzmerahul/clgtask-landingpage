@@ -6,7 +6,7 @@
 }
 
 body {
-    font-family: 'Inter', sans-serif; /* A modern font choice */
+    font-family: 'Inter', sans-serif;
     margin: 0;
     color: var(--text-color);
     background: linear-gradient(315deg, #0f2027, #203a43, #2c5364);
@@ -14,7 +14,7 @@ body {
     animation: gradient-animation 15s ease infinite;
 }
 
-/* Animated gradient keyframes */
+
 @keyframes gradient-animation {
     0% { background-position: 0% 50%; }
     50% { background-position: 100% 50%; }
@@ -28,7 +28,7 @@ body {
     justify-content: center;
     padding: 2rem;
     gap: 2rem;
-    flex-wrap: wrap; /* Allows image to stack on small screens */
+    flex-wrap: wrap;
 }
 
 .hero-content {
@@ -72,7 +72,6 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
-/* Styles for scroll animation */
 .reveal {
     opacity: 0;
     transform: translateY(30px);
